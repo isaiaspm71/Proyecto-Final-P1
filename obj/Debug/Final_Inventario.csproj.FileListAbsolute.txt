@@ -1,0 +1,9 @@
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\bin\Debug\Final_Inventario.exe.config
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\bin\Debug\Final_Inventario.exe
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\bin\Debug\Final_Inventario.pdb
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.csproj.AssemblyReference.cache
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.Properties.Resources.resources
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.csproj.GenerateResource.cache
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.csproj.CoreCompileInputs.cache
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.exe
+C:\Users\Isaia\OneDrive\Documentos\Visual Studio 2022\Code Snippets\Visual C#\Final_Inventario\Final_Inventario\obj\Debug\Final_Inventario.pdb

@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.dbmdl
+*.jfm
+*.pdb
+
+# Build
+bin/
+obj/
+
+# Otros
+*.log
+*.vsix
+*.vsixmanifest
